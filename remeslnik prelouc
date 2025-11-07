@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Řemeslník s.r.o. – Přelouč</title>
+  <style>
+    :root {
+      --bg: #f8f8f8;
+      --card: #ffffff;
+      --primary: #184b4b;
+      --text: #333;
+      --muted: #777;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: #fff;
+      border-bottom: 1px solid #e5e5e5;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .container {
+      width: min(900px, 100%);
+      margin: 0 auto;
+      padding: 0 1.2rem;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 58px;
+    }
+    .logo { font-weight: 700; color: var(--primary); }
+    nav a {
+      margin-left: 1rem;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+    }
+    nav a:hover { color: var(--primary); }
+    .hero {
+      padding: 3rem 0 2rem;
+      text-align: left;
+    }
+    .hero h1 {
+      margin-bottom: .5rem;
+      color: var(--primary);
+    }
+    .hero p { color: var(--muted); max-width: 560px; }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      padding: .6rem 1.3rem;
+      border-radius: 999px;
+      text-decoration: none;
+      margin-top: 1.3rem;
+      font-weight: 600;
+    }
+    section {
+      padding: 2.6rem 0 0;
+    }
+    h2 {
+      margin-bottom: 1rem;
+      font-size: 1.4rem;
+      color: var(--primary);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid #eee;
+      border-radius: .7rem;
+      padding: 1.2rem 1rem 1rem;
+      margin-bottom: 1.2rem;
+    }
+    form label { display: block; font-weight: 500; margin-bottom: .2rem; }
+    input, textarea {
+      width: 100%;
+      padding: .55rem .6rem;
+      border: 1px solid #ddd;
+      border-radius: .4rem;
+      margin-bottom: .7rem;
+      font-family: inherit;
+    }
+    textarea { min-height: 110px; }
+    footer {
+      text-align: center;
+      padding: 2rem 0 2.5rem;
+      color: #999;
+      font-size: .8rem;
+    }
+    @media (max-width: 720px) {
+      nav { display: none; }
+      .hero { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <div class="logo">Řemeslník s.r.o.</div>
+      <nav>
+        <a href="#sluzby">Služby</a>
+        <a href="#reference">Reference</a>
+        <a href="#onas">O nás</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Řemeslník s.r.o. – Přelouč</h1>
+      <p>Stavební a řemeslné práce pro domy, byty i firmy v okolí Přelouče a Pardubic. Děláme věci jednoduše, poctivě a v domluveném termínu.</p>
+      <a href="#kontakt" class="btn">Chci nezávaznou cenu</a>
+    </section>
+
+    <section id="sluzby">
+      <h2>Služby</h2>
+      <div class="card">
+        <strong>Stavební práce</strong><br>
+        Rekonstrukce, zednictví, omítky, fasády, drobné přístavby.
+      </div>
+      <div class="card">
+        <strong>Instalatérství</strong><br>
+        Voda, topení, plyn, výměny a opravy.
+      </div>
+      <div class="card">
+        <strong>Elektro</strong><br>
+        Nové rozvody, rekonstrukce, montáž svítidel.
+      </div>
+      <div class="card">
+        <strong>Truhlářské práce</strong><br>
+        Nábytek na míru, pergoly, opravy dřeva.
+      </div>
+    </section>
+
+    <section id="reference">
+      <h2>Reference</h2>
+      <div class="card">
+        <strong>Rekonstrukce koupelny – Přelouč (2024)</strong><br>
+        Kompletní vybourání, nové rozvody, obklad, sanita.
+      </div>
+      <div class="card">
+        <strong>Fasáda RD – Lázně Bohdaneč (2023)</strong><br>
+        Zateplení a finální omítka.
+      </div>
+      <div class="card">
+        <strong>Pergola na zahradě – Pardubice (2025)</strong><br>
+        Dřevěná konstrukce na míru, nátěr.
+      </div>
+    </section>
+
+    <section id="onas">
+      <h2>O nás</h2>
+      <div class="card">
+        Jsme menší řemeslná firma z Přelouče. Díky tomu se s námi domluvíte přímo, bez prostředníků. Umíme zajistit i další profese, takže máte jednoho dodavatele.
+      </div>
+    </section>
+
+    <section id="kontakt">
+      <h2>Kontakt</h2>
+      <div class="card">
+        <p>
+          📍 Masarykovo náměstí 10, 535 01 Přelouč<br>
+          📞 +420 777 123 456<br>
+          ✉️ info@remeslnik-prelouc.cz
+        </p>
+        <form>
+          <label for="name">Jméno</label>
+          <input id="name" name="name" type="text" placeholder="Jan Novák" required>
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="jan.novak@example.com" required>
+          <label for="msg">Co potřebujete?</label>
+          <textarea id="msg" name="msg" placeholder="Např. rekonstrukce koupelny, termín jaro"></textarea>
+          <button class="btn" type="submit">Odeslat</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Řemeslník s.r.o., Přelouč
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
